@@ -1,0 +1,15 @@
+:root { --bg:#120404; --card:#1d0a0a; --garis:#3a1212; --merah:#e21d1d; --teks:#f2dede; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--teks); font:16px/1.5 system-ui, sans-serif; }
+main { max-width:440px; margin:auto; padding:16px; display:grid; gap:14px; }
+.card { background:var(--card); border:1px solid var(--garis); padding:16px; border-radius:14px; display:grid; gap:10px; }
+input, button, select { font:inherit; padding:12px; border-radius:8px; border:1px solid var(--garis); width:100%; background:#0d0202; color:var(--teks); }
+button { background:var(--merah); color:#fff; border:0; font-weight:700; cursor:pointer; }
+button.alt { background:transparent; border:1px solid var(--merah); color:var(--merah); }
+nav { display:flex; gap:8px; }
+nav button { background:#0d0202; color:var(--teks); border:1px solid var(--garis); }
+nav button.aktif { background:var(--merah); color:#fff; border-color:var(--merah); }
+.kartu-profil { display:grid; grid-template-columns:72px 1fr; gap:12px; align-items:center; }
+.avatar { width:72px; height:72px; border-radius:12px; background:#0d0202; border:2px solid var(--merah); object-fit:cover; }
+.label { font-size:.8rem; color:#b98888; }
+.baris { display:flex; justify-content:space-between; border-bottom:1px solid var(--garis); padding:6px 0; }
